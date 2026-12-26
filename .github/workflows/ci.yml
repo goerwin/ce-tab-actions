@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  shared:
+    uses: goerwin/dotfiles/.github/workflows/shared-ci.yml@main
+    with:
+      runner: ubuntu-latest
+      run: npm run ci
