@@ -11,6 +11,6 @@
     "ci": "pnpm run check && pnpm test"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=26"
   }
 }

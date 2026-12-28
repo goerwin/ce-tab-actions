@@ -74,7 +74,7 @@ Old error entries can remain visible after the underlying problem is fixed.
 
 ## Development
 
-Use Node.js 22 or newer and pnpm. No package installation is needed:
+Use Node.js 26 or newer and pnpm. No package installation is needed:
 
 ```sh
 pnpm run check
