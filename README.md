@@ -74,11 +74,11 @@ Old error entries can remain visible after the underlying problem is fixed.
 
 ## Development
 
-Use Node.js 22 or newer. No package installation is needed:
+Use Node.js 22 or newer and pnpm. No package installation is needed:
 
 ```sh
-npm run check
-npm test
+pnpm run check
+pnpm test
 ```
 
 `background.js` registers events and serializes actions. `tab-actions.js`

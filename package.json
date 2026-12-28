@@ -4,10 +4,11 @@
   "private": true,
   "type": "module",
   "description": "Build-free Chrome extension for navigating and moving tabs",
+  "packageManager": "pnpm@12.31.0",
   "scripts": {
     "check": "node --check background.js && node --check tab-actions.js && node --check settings.js && node --check options.js",
     "test": "node --test",
-    "ci": "npm run check && npm test"
+    "ci": "pnpm run check && pnpm test"
   },
   "engines": {
     "node": ">=22"
